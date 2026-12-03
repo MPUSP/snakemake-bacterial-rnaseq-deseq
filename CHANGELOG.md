@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.3](https://github.com/MPUSP/snakemake-bacterial-rnaseq-deseq/compare/v2.2.2...v2.2.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* number of colors in sizefactor plot ([11e514d](https://github.com/MPUSP/snakemake-bacterial-rnaseq-deseq/commit/11e514dfb0c4a58245fd3df643c5d37965a53e60))
+* number of colors in sizefactor plot should be dependent on all conditions in the sample sheet. ([30759e6](https://github.com/MPUSP/snakemake-bacterial-rnaseq-deseq/commit/30759e6fcfac1201fbe1973b33654b19cd8723fd))
+
 ## [2.2.2](https://github.com/MPUSP/snakemake-bacterial-rnaseq-deseq/compare/v2.2.1...v2.2.2) (2026-10-16)
 
 
