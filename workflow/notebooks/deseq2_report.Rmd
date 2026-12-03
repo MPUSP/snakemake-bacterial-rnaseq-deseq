@@ -337,7 +337,7 @@ plot_size_factors <- estimateSizeFactors(deseq_data) %>%
   ) +
   custom_theme(legend.position = "bottom") +
   theme(axis.text.x = element_text(angle = 90, vjust = 0.5)) +
-  scale_color_manual(values = custom_range(length(unique(df_deseq$condition))))
+  scale_color_manual(values = custom_range(n_distinct(df_samples$condition)))
 
 save_plot(plot_size_factors, width = 7, height = 7)
 print(plot_size_factors)
